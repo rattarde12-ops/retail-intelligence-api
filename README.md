@@ -2,6 +2,13 @@
 
 A containerized REST API for querying retail inventory and sales data. This project demonstrates a small, layered FastAPI service backed by PostgreSQL, with request validation, SQLAlchemy queries, repeatable database initialization, and isolated API tests.
 
+## Live Deployment
+
+The application is deployed on Render and uses a PostgreSQL database.
+
+- Live API: [https://retail-intelligence-api-yuhv.onrender.com](https://retail-intelligence-api-yuhv.onrender.com)
+- Interactive Swagger Documentation: [https://retail-intelligence-api-yuhv.onrender.com/docs](https://retail-intelligence-api-yuhv.onrender.com/docs)
+
 ## Features
 
 - Retail summary: product/order counts, non-cancelled revenue, and pending-order count.
